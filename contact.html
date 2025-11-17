@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Contact Us</h1>
+    <p>We’d love to hear from you! Fill out the form below.</p>
+
+    <form onsubmit="submitContactForm(event)">
+      <input type="text" id="contact-name" placeholder="Your Name" required />
+      <input type="email" id="contact-email" placeholder="Your Email" required />
+      <textarea id="contact-message" placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+    <br>
+    <a href="home.html">← Back to Home</a>
+  </div>
+
+  <script>
+    function submitContactForm(e) {
+      e.preventDefault();
+      const name = document.getElementById('contact-name').value;
+      alert(`Thanks, ${name}. We'll get back to you soon.`);
+      document.querySelector('form').reset();
+    }
+  </script>
+</body>
+</html>

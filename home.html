@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SkillShot - Candidate Shortlisting</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="home-body">
+  <div class="container">
+    <h1>Welcome to SkillShot Platform</h1>
+
+    <div class="form-section">
+      <h2>Add Candidate</h2>
+      <input type="text" id="name" placeholder="Candidate Name" />
+      <input type="text" id="skills" placeholder="Skills (comma separated)" />
+      <button onclick="addCandidate()">Add</button>
+    </div>
+
+    <div class="filter-section">
+      <h2>Shortlist Candidates</h2>
+      <input type="text" id="filterSkills" placeholder="Enter required skills" />
+      <button onclick="shortlistCandidates()">Shortlist</button>
+    </div>
+
+    <div>
+      <h3>All Candidates:</h3>
+      <ul id="candidateList"></ul>
+    </div>
+
+    <div>
+      <h3>Shortlisted Candidates:</h3>
+      <ul id="shortlist"></ul>
+    </div>
+
+    <div class="buttons">
+      <a href="contact.html">📩 Contact Us</a>
+      <button class="logout" onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+  <script src="auth.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
